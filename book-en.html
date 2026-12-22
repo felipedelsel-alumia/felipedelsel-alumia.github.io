@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI model book, Alumia Studio</title>
+<meta name="description" content="Eight AI models ready for campaigns, e-commerce and video. The Alumia Studio book.">
+<link rel="canonical" href="https://felipedelsel-alumia.github.io/book-en.html"><link rel="alternate" hreflang="es" href="https://felipedelsel-alumia.github.io/book.html"><link rel="alternate" hreflang="en" href="https://felipedelsel-alumia.github.io/book-en.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://felipedelsel-alumia.github.io/book-en.html"><meta property="og:title" content="AI model book, Alumia Studio"><meta property="og:description" content="Eight AI models ready for campaigns, e-commerce and video. The Alumia Studio book."><meta property="og:image" content="https://felipedelsel-alumia.github.io/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_US"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<link rel="preload" href="fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Marca: verde ácido, violeta y blanco. Nunca texto negro. */
+@font-face{font-family:"Archivo Black";src:url(fonts/archivo-black.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"League Spartan";src:url(fonts/league-spartan-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Roboto Mono";src:url(fonts/roboto-mono-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--acid:#c2ff00;--violet:#67209b;--deep:#4b1375;--white:#fff;--pad:clamp(16px,2.6vw,40px);color-scheme:only light}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--violet);color:var(--white);font:400 17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:.86;letter-spacing:-.045em;text-transform:uppercase}
+h2,.serv .big{white-space:nowrap}
+.phr{display:grid;gap:clamp(16px,1.7vw,28px);justify-items:start}
+.phr .big{font-size:clamp(30px,4.7vw,92px);line-height:.92;margin-left:-.03em}
+.phr .big span{display:block}
+@media (max-width:640px){.phr .big{font-size:6.6vw}}
+.sub{font:700 clamp(22px,2.5vw,38px)/1.12 "League Spartan",sans-serif;letter-spacing:-.015em}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+.acid{background:var(--acid);color:var(--violet)}.acid :focus-visible{outline-color:var(--violet)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;z-index:20;inset:0 0 auto;display:flex;justify-content:space-between;align-items:flex-start;padding:14px var(--pad);pointer-events:none}
+.nav>*{pointer-events:auto;background:var(--violet);height:48px;display:flex;align-items:center;border-radius:10px}
+.nav .logo{padding:0 16px}.nav .logo img{width:176px;height:auto}
+.nav nav{padding:0 6px;gap:2px}
+.nav nav a{white-space:nowrap;padding:0 clamp(7px,.9vw,13px);height:44px;display:flex;align-items:center;text-decoration:none;font-weight:600;font-size:15px;border-radius:7px}
+.nav nav a:hover{background:var(--acid);color:var(--violet)}
+.nav nav .lang{color:var(--acid)}.nav nav .lang:hover{color:var(--violet)}
+.nav button{display:none;padding:0 18px;font-weight:600}
+@media (max-width:820px){
+ .nav .logo img{width:150px}
+ .nav button{display:flex;position:relative;z-index:2}
+ .nav nav{position:fixed;inset:0;height:auto;border-radius:0;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;padding:0 var(--pad);visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+ .nav.open nav{visibility:visible;opacity:1}
+ .nav .logo{position:relative;z-index:2}
+ .nav nav a{font:400 12.4vw/1.12 "Archivo Black",sans-serif;letter-spacing:-.045em;text-transform:uppercase;color:var(--acid);height:auto;padding:4px 0}
+}
+</style>
+<header class="nav" id="nav">
+  <a class="logo" href="en.html" aria-label="Alumia Studio, go to home"><img src="img/alumia-verde.png" alt="Alumia Studio" width="1080" height="131"></a>
+  <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links" aria-label="Sections">
+    <a href="en.html#campanas">Campaigns</a><a href="en.html#ecommerce">E-commerce</a><a href="en.html#social">Social</a><a href="book-en.html" aria-current="page">Book</a><a href="en.html#clientes">Clients</a><a href="#contacto">Contact</a><a class="lang" href="book.html" hreflang="es" lang="es" aria-label="Versión en español">ES</a>
+  </nav>
+</header>
+
+<style>
+.nav nav a[aria-current]{background:var(--acid);color:var(--violet)}
+.open{padding:clamp(104px,10vw,150px) var(--pad) clamp(34px,4vw,60px)}
+.open h1{font-size:min(10.9vw,230px);margin-left:-.04em}
+.open h1 span{display:block;white-space:nowrap}
+.open p{margin-top:clamp(24px,3vw,44px);max-width:24em}
+@media (max-width:820px){.nav nav a[aria-current]{background:none;color:var(--white)}.open h1{font-size:10.9vw}}
+</style>
+<main>
+<section class="open acid">
+  <h1><span>Your next</span><span>campaign is</span><span>already cast.</span></h1>
+  <p class="sub">Eight AI models, ready for campaigns, e-commerce and video. Pick a face.</p>
+</section>
+
+<style>
+/* Una cara: la foto se ubica por los ojos. --x --y son el punto entre los ojos y --w cuánto se agranda. */
+.face{position:absolute;overflow:hidden;background:var(--deep)}
+.face img{position:absolute;left:50%;top:50%;width:calc(var(--w)*100%);max-width:none;transform:translate(calc(var(--x)*-100%),calc(var(--y)*-100%));transition:top .55s cubic-bezier(.2,.7,.2,1),opacity .3s}
+.face .duo{z-index:1}
+.look{height:330vh}
+.look .stick{position:sticky;top:0;height:100vh;height:100svh;padding-top:76px;display:flex;flex-direction:column;overflow:hidden}
+.band{position:relative;display:block;flex:1 1 0;min-height:0;overflow:hidden;text-decoration:none;color:var(--acid);transition:flex-grow .55s cubic-bezier(.2,.7,.2,1)}
+.band .face{inset:0 0 0 34%}
+.band .face::after{content:"";position:absolute;z-index:2;inset:0;background:linear-gradient(90deg,var(--violet),rgba(103,32,155,0) 34%)}
+.band .big{position:absolute;z-index:3;left:var(--pad);top:50%;translate:0 -50%;font-size:min(9.2vh,8.6vw);line-height:.8;margin-left:-.04em}
+.band p{position:absolute;z-index:3;left:var(--pad);bottom:18px;width:25%;color:var(--white);font-weight:600;opacity:0;transition:opacity .15s}
+.band p u{color:var(--acid);text-underline-offset:4px;text-decoration-thickness:2px}
+.band.on{flex-grow:4.8}
+.band.on .duo{opacity:0}.band.on .face img{top:43%}
+.band.on p{opacity:1;transition:opacity .3s .25s}
+.band:focus-visible{outline-offset:-4px}
+@media (max-width:820px){.look{height:300vh}.band .face{left:26%}.band .big{font-size:min(8.6vh,11.4vw)}.band p{width:auto;bottom:12px;text-shadow:0 0 12px var(--deep)}.band.on .big{top:38%}}
+</style>
+<section class="look" id="look" aria-label="Models"><div class="stick" id="bands"></div></section>
+
+<style>
+.con{padding:clamp(90px,11vw,170px) var(--pad) 26px;min-height:92vh;display:flex;flex-direction:column;justify-content:space-between;gap:60px}
+.con h2{font-size:min(13.7vw,290px);margin-left:-.04em}
+.con h2 span{display:block}
+.con>div{display:grid;gap:30px;justify-items:start}.con .sub{max-width:24em}
+.con ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center}
+.con a{text-underline-offset:6px;text-decoration-thickness:2px}
+.cop{height:44px;padding:0 16px;background:var(--violet);color:var(--acid);font-weight:600;border-radius:8px}
+.con footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;font-size:15px}
+</style>
+<section class="con acid" id="contacto">
+  <h2><span>Need a</span><span>new face?</span></h2>
+  <div><p class="sub">We create it for your brand. Tell us the age, the style and where it will run.</p>
+  <ul class="sub"><li><a href="mailto:felipe@alumiastudio.net?subject=Custom%20casting%20request">felipe@alumiastudio.net</a></li><li><button class="cop" data-copy style="font-size:17px;font-family:Inter,sans-serif">Copy email</button></li></ul></div>
+  <footer><span>Every model in this book is made with AI.</span><a href="en.html">Back to the site</a></footer>
+</section>
+</main>
+
+<style>
+dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:var(--violet);color:var(--white);overflow-y:auto;overflow-x:hidden;overscroll-behavior:contain}
+.bar{position:fixed;z-index:9;right:var(--pad);top:14px;display:flex;gap:8px}
+.bar button{width:52px;height:52px;border-radius:50%;background:var(--acid);color:var(--violet);display:grid;place-items:center}
+.bar button:hover{background:var(--white)}
+.bar svg{width:22px;fill:none;stroke:currentColor;stroke-width:3}
+.top{position:relative;height:100vh;height:100svh;overflow:hidden}
+.top .face{inset:0 0 0 34%}
+.top .face img{top:var(--t);transition:none}
+.top .face::after{content:"";position:absolute;z-index:2;inset:0;background:linear-gradient(0deg,rgba(75,19,117,.88),rgba(103,32,155,0) 46%)}
+.top h2{position:absolute;z-index:3;left:var(--pad);bottom:.1em;margin-left:-.05em;color:var(--acid);font-size:min(var(--n),42svh);line-height:.76}
+.who{position:absolute;z-index:3;left:var(--pad);top:26px;width:calc(34% - 2*var(--pad));display:grid;gap:22px;justify-items:start}
+.who b{font-weight:600;color:var(--acid)}
+.go{display:inline-flex;align-items:center;min-height:60px;padding:8px 22px;background:var(--acid);color:var(--violet);font-size:clamp(19px,1.75vw,28px);text-decoration:none;line-height:1}
+.go:hover{background:var(--white)}
+.who a:not(.go){text-underline-offset:4px;text-decoration-thickness:2px;font-weight:600}
+.rows{display:grid;gap:clamp(8px,1vw,16px);padding:clamp(8px,1vw,16px) var(--pad) clamp(50px,7vw,110px)}
+.rows div{display:flex;gap:clamp(8px,1vw,16px)}
+.rows img{width:0;flex:calc(var(--r)*10) 1 0;aspect-ratio:var(--r);object-fit:cover;background:var(--deep)}
+.nxt .band{height:min(44vh,430px)}
+.nxt .band .big{font-size:min(var(--nn),30vh)}
+.nxt .band p{opacity:1;bottom:auto;top:18px}
+@media (hover:hover){.nxt .band:hover .duo{opacity:0}.nxt .band:hover .face img{top:43%}}
+@media (max-width:820px){
+ .top{height:auto}.top .face{position:relative;inset:auto;height:66svh}
+ .top h2{bottom:auto;top:66svh;translate:0 -62%}
+ .who{position:static;width:auto;padding:calc(var(--n)*.36 + 26px) var(--pad) 34px}
+ .rows{padding-inline:8px}.nxt .band{height:34svh}.nxt .band .big{font-size:min(var(--nn),20vw)}
+}
+</style>
+<dialog id="dlg" aria-labelledby="mt">
+  <div class="bar"><button data-d="-1" aria-label="Previous model"><svg viewBox="0 0 24 24"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button><button data-d="1" aria-label="Next model"><svg viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button><button id="close" aria-label="Back to the book"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div>
+  <div class="top"><div class="face" id="mf"></div><h2 class="big" id="mt"></h2>
+    <div class="who"><b>AI model</b><p class="sub" id="md"></p><p id="mx"></p><a class="go big" id="go"></a><button class="cop" data-copy style="background:none;color:var(--white);padding:0;text-decoration:underline;text-underline-offset:4px">Copy email</button></div></div>
+  <div class="rows" id="rows"></div>
+  <div class="nxt" id="nxt"></div>
+</dialog>
+
+<script>
+{
+/* ───────── CONTENIDO: para sumar una modelo, agregá un renglón ─────────
+   n nombre · d descripción · f número de foto que va de tapa · e [x, y, distancia] de los ojos en esa foto (de 0 a 1)
+   r proporción (ancho/alto) de cada foto, en orden. · o (opcional) orden en que se muestran en la galería. Las fotos son img/b-id-1.webp, 2, 3… y la tapa violeta img/d-id.webp */
+const M={
+ mili:{n:'Mili',d:'Brunette, long straight hair with bangs.',f:1,e:[.367,.267,.30],r:[0.75,1.333,0.75,0.75,0.806,0.806,0.75,0.75,0.75,0.671,0.747,0.747,0.747,0.747,0.806,0.671,0.56],o:[12,15,3,13,16,6,17,14,2,8,11,5,4,7,9,10]},
+ ambar:{n:'Ambar',d:'Burgundy hair, wavy with bangs.',f:1,e:[.45,.257,.226],r:[0.75,0.806,0.75,0.75,0.75,0.671,0.75,0.75,0.75,0.671,0.557,0.556,0.806,0.671,0.806,0.671],o:[11,13,3,7,14,15,4,12,8,5,2,16,9,6,10]},
+ juana:{n:'Juana',d:'Brunette, short bob with bangs.',f:1,e:[.477,.276,.246],r:[0.75,0.806,0.75,0.806,0.671,0.671,0.75,0.75,0.806,0.671,0.747,0.747,0.748,0.806,0.671,0.671,0.75,0.72],o:[14,17,15,3,13,9,18,2,6,8,16,4,10,5,7]},
+ renata:{n:'Renata',d:'Dark hair, long with bangs.',f:2,e:[.498,.252,.214],r:[0.75,0.806,0.75,0.806,0.671,0.671,0.75,0.806,0.671,0.671,0.747,0.747,0.806,0.747,0.747,0.75,0.566,0.75],o:[18,11,1,12,5,16,17,3,8,4,6,9,10,7]},
+ lola:{n:'Lola',d:'Brunette, long wavy hair.',f:1,e:[.503,.447,.148],r:[.75,.75,.75,.671,.806,.75,.75,.75,.75,0.726,0.75,0.806,0.75,0.75,0.747],o:[11,12,2,13,3,10,14,7,6,8,5,9,4]},
+ benedicta:{n:'Benedicta',d:'Brunette, long hair, center part.',f:1,e:[.413,.227,.212],r:[0.75,0.75,0.75,0.671,0.75,0.562,0.671,0.75,0.75,0.562,0.75],o:[10,11,2,5,3,6,7,8,9,4]},
+ elena:{n:'Elena',d:'Dark blonde, long wavy hair.',x:'She is the face of the Oura summer campaign. <a href="en.html#campanas">See campaigns</a>',f:10,e:[.516,.204,.152],r:[1.491,1.491,.666,.75,1.491,.671,1.491,1.491,.671,.67]},
+ cande:{n:'Cande',d:'Redhead, long wavy hair and freckles.',f:2,e:[.475,.24,.143],r:[0.75,0.806,0.75,0.75,0.75,0.671,0.75,0.75,0.75,0.75,0.75,0.806,0.747,0.747,0.671,0.562,0.75,0.681],o:[18,12,1,5,16,17,11,15,10,6,3,7,4,8,9]}
+};
+const MAIL='felipe@alumiastudio.net';
+const ids=Object.keys(M),$=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches,small=matchMedia('(max-width:820px)');
+const zoom=([x,,d])=>Math.max(.3/d,.5/x,.5/(1-x)).toFixed(3);
+const size=n=>Math.min(30,88/(n.length*.7)).toFixed(1)+'vw';
+const src=id=>`img/b-${id}-${M[id].f}.webp`,vars=id=>`--x:${M[id].e[0]};--y:${M[id].e[1]};--w:${zoom(M[id].e)}`;
+const face=(id,duo)=>`<img src="${src(id)}" alt="${duo?'':M[id].n}" ${duo?'loading="lazy"':''} decoding="async">${duo?`<img class="duo" src="img/d-${id}.webp" alt="" decoding="async">`:''}`;
+const band=(id,t)=>`<a class="band" href="#${id}" style="${vars(id)}"><span class="face">${face(id,1)}</span><span class="big">${M[id].n}</span><p>${t}</p></a>`;
+$('#bands').innerHTML=ids.map(id=>band(id,'<u>See her book</u>')).join('');
+
+/* las miradas se abren solas al bajar, o con el mouse o el teclado */
+const look=$('#look'),bands=$$('#bands .band');let cur=-1,force=null,lock=0,mx,my;
+const set=i=>{if(i===cur)return;cur=i;bands.forEach((b,k)=>b.classList.toggle('on',k===i));lock=performance.now()+320};
+const byScroll=()=>{const r=look.getBoundingClientRect(),n=bands.length;set(Math.min(n-1,Math.max(0,Math.floor(-r.top/(r.height-innerHeight)*n))))};
+addEventListener('scroll',byScroll,{passive:true});byScroll();
+$('#bands').addEventListener('pointermove',e=>{if(e.pointerType!=='mouse'||(e.clientX===mx&&e.clientY===my))return;mx=e.clientX;my=e.clientY;if(performance.now()<lock)return;const b=e.target.closest('.band');if(b)set(bands.indexOf(b))});
+$('#bands').addEventListener('focusin',e=>{const b=e.target.closest('.band');if(b&&b.matches(':focus-visible'))set(bands.indexOf(b))});
+
+/* ───────── el book de cada una ───────── */
+const dlg=$('#dlg');let now=null,from=null;
+const rows=id=>{const it=(M[id].o||M[id].r.map((r,i)=>i+1)).filter(n=>n!==M[id].f).map(n=>[M[id].r[n-1],n]),goal=small.matches?[1.4,.8]:[2.2,1.5];
+  /* la tapa no se repite en la galería */
+  const o=[];let a=[],s=0;for(const x of it){a.push(x);s+=x[0];if(s>=goal[o.length%2]*.92){o.push(a);a=[];s=0}}
+  if(a.length)(s<1&&o.length?o[o.length-1].push(...a):o.push(a));
+  return o.map(l=>`<div>${l.map(([r,n])=>`<img src="img/b-${id}-${n}.webp" alt="${M[id].n}, photo ${n}" style="--r:${r}" loading="lazy" decoding="async">`).join('')}</div>`).join('')};
+const place=()=>{if(!now)return;const f=$('#mf'),im=f.firstElementChild,h=f.clientHeight,ih=f.clientWidth*zoom(M[now].e)/(M[now].f?M[now].r[M[now].f-1]:1),y=M[now].e[1]*ih;
+  const t=Math.max(h-(ih-y),Math.min(h*.4,y));im.style.setProperty('--t',t+'px');return t};
+const show=id=>{const m=M[id],was=dlg.open;now=id;
+  $('#mf').innerHTML=face(id);$('#mf').style.cssText=vars(id);$('#mt').textContent=m.n;dlg.style.setProperty('--n',size(m.n));
+  $('#md').textContent=m.d;$('#mx').innerHTML=m.x||'';$('#mx').hidden=!m.x;$('#go').textContent='I want '+m.n;
+  $('#go').href=`mailto:${MAIL}?subject=${encodeURIComponent(`I want ${m.n} for my brand`)}`;
+  $('#rows').innerHTML=rows(id);const nx=ids[(ids.indexOf(id)+1)%ids.length];$('#nxt').innerHTML=band(nx,'Next');dlg.style.setProperty('--nn',size(M[nx].n));
+  if(!was){document.documentElement.style.overflow='hidden';dlg.showModal()}dlg.scrollTop=0;
+  const t=place(),f=$('#mf').getBoundingClientRect(),o={duration:720,easing:'cubic-bezier(.2,.8,.15,1)'};
+  if(!calm){
+    if(from){const a=from.top-f.top,dy=a+from.height*from.k-t;
+      $('#mf').animate([{clipPath:`inset(${Math.max(0,a)}px 0 ${Math.max(0,f.height-a-from.height)}px 0)`},{clipPath:'inset(0)'}],o);
+      $('#mf').firstElementChild.animate([{marginTop:dy+'px'},{marginTop:0}],o)}
+    $('#mt').animate([{transform:'translateY(70%)',clipPath:'inset(0 0 70% 0)'},{transform:'none',clipPath:'inset(-20%)'}],{...o,delay:from?180:0,fill:'backwards'});
+    $('.who').animate([{opacity:0},{opacity:1}],{duration:400,delay:260,fill:'backwards'})}
+  from=null};
+document.addEventListener('click',e=>{const b=e.target.closest('.band');if(!b)return;const r=b.querySelector('.face').getBoundingClientRect();from={top:r.top,height:r.height,k:b.classList.contains('on')||b.matches('.nxt *')?.43:.5}},true);
+/* cada modelo tiene su link: book.html#mili */
+const route=()=>{const id=location.hash.slice(1);if(M[id])show(id);else if(dlg.open)dlg.close()};
+addEventListener('hashchange',route);
+dlg.addEventListener('close',()=>{const i=ids.indexOf(now);now=null;document.documentElement.style.overflow='';if(M[location.hash.slice(1)])location.hash='roster';if(i>=0){set(i);bands[i].focus({preventScroll:true})}});
+$('#close').onclick=()=>dlg.close();
+const turn=d=>location.hash=ids[(ids.indexOf(now)+d+ids.length)%ids.length];
+$$('.bar [data-d]').forEach(b=>b.onclick=()=>turn(+b.dataset.d));
+dlg.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d){e.preventDefault();turn(d)}});
+small.addEventListener('change',()=>{if(now)$('#rows').innerHTML=rows(now)});addEventListener('resize',()=>{place();byScroll()});
+
+/* menú del celular y mail */
+const nav=$('#nav'),mb=$('#menu'),tog=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'};
+mb.onclick=()=>tog(!nav.classList.contains('open'));$('#links').onclick=()=>tog(false);
+addEventListener('keydown',e=>e.key==='Escape'&&tog(false));
+$$('[data-copy]').forEach(b=>b.onclick=async()=>{try{await navigator.clipboard.writeText(MAIL);b.textContent='Copied'}catch{b.textContent=MAIL}setTimeout(()=>b.textContent='Copy email',2600)});
+route();
+}
+</script>
+</body>
+</html>

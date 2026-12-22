@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alumia Studio</title>
+<meta name="description" content="AI photo, video and campaign studio for fashion and product brands. Buenos Aires.">
+<link rel="canonical" href="https://felipedelsel-alumia.github.io/en.html"><link rel="alternate" hreflang="es" href="https://felipedelsel-alumia.github.io/"><link rel="alternate" hreflang="en" href="https://felipedelsel-alumia.github.io/en.html">
+<meta property="og:type" content="website"><meta property="og:url" content="https://felipedelsel-alumia.github.io/en.html"><meta property="og:title" content="Alumia Studio"><meta property="og:description" content="AI photo, video and campaign studio for fashion and product brands. Buenos Aires."><meta property="og:image" content="https://felipedelsel-alumia.github.io/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:locale" content="en_US"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/favicon.png">
+<link rel="preload" href="fonts/archivo-black.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* Marca: verde ácido, violeta y blanco. Nunca texto negro. */
+@font-face{font-family:"Archivo Black";src:url(fonts/archivo-black.woff2) format("woff2");font-display:swap}
+@font-face{font-family:"League Spartan";src:url(fonts/league-spartan-700.woff2) format("woff2");font-weight:700;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-400.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Inter;src:url(fonts/inter-600.woff2) format("woff2");font-weight:600;font-display:swap}
+@font-face{font-family:"Roboto Mono";src:url(fonts/roboto-mono-700.woff2) format("woff2");font-weight:700;font-display:swap}
+:root{--acid:#c2ff00;--violet:#67209b;--deep:#4b1375;--white:#fff;--pad:clamp(16px,2.6vw,40px);color-scheme:only light}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--violet);color:var(--white);font:400 17px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:"Archivo Black",Impact,sans-serif;font-weight:400;line-height:.86;letter-spacing:-.045em;text-transform:uppercase}
+h2,.serv .big{white-space:nowrap}
+.phr{display:grid;gap:clamp(16px,1.7vw,28px);justify-items:start}
+.phr .big{font-size:clamp(30px,4.7vw,92px);line-height:.92;margin-left:-.03em}
+.phr .big span{display:block}
+@media (max-width:640px){.phr .big{font-size:6.6vw}}
+.sub{font:700 clamp(22px,2.5vw,38px)/1.12 "League Spartan",sans-serif;letter-spacing:-.015em}
+img,video{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
+:focus-visible{outline:3px solid var(--white);outline-offset:3px}
+.acid{background:var(--acid);color:var(--violet)}.acid :focus-visible{outline-color:var(--violet)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{position:fixed;z-index:20;inset:0 0 auto;display:flex;justify-content:space-between;align-items:flex-start;padding:14px var(--pad);pointer-events:none}
+.nav>*{pointer-events:auto;background:var(--violet);height:48px;display:flex;align-items:center;border-radius:10px}
+.nav .logo{padding:0 16px}.nav .logo img{width:176px;height:auto}
+.nav nav{padding:0 6px;gap:2px}
+.nav nav a{white-space:nowrap;padding:0 clamp(7px,.9vw,13px);height:44px;display:flex;align-items:center;text-decoration:none;font-weight:600;font-size:15px;border-radius:7px}
+.nav nav a:hover{background:var(--acid);color:var(--violet)}
+.nav nav .lang{color:var(--acid)}.nav nav .lang:hover{color:var(--violet)}
+.nav button{display:none;padding:0 18px;font-weight:600}
+@media (max-width:820px){
+ .nav .logo img{width:150px}
+ .nav button{display:flex;position:relative;z-index:2}
+ .nav nav{position:fixed;inset:0;height:auto;border-radius:0;flex-direction:column;align-items:flex-start;justify-content:center;gap:0;padding:0 var(--pad);visibility:hidden;opacity:0;transition:opacity .2s,visibility .2s}
+ .nav.open nav{visibility:visible;opacity:1}
+ .nav .logo{position:relative;z-index:2}
+ .nav nav a{font:400 12.4vw/1.12 "Archivo Black",sans-serif;letter-spacing:-.045em;text-transform:uppercase;color:var(--acid);height:auto;padding:4px 0}
+}
+</style>
+<header class="nav" id="nav">
+  <a class="logo" href="#inicio" aria-label="Alumia Studio, back to top"><img src="img/alumia-verde.png" alt="Alumia Studio" width="1080" height="131"></a>
+  <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
+  <nav id="links" aria-label="Sections">
+    <a href="#campanas">Campaigns</a><a href="#ecommerce">E-commerce</a><a href="#social">Social</a><a href="book-en.html">Book</a><a href="#clientes">Clients</a><a href="#contacto">Contact</a><a class="lang" href="index.html" hreflang="es" lang="es" aria-label="Versión en español">ES</a>
+  </nav>
+</header>
+
+<style>
+.hero{height:165vh}
+.hero .stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--deep)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .ban{position:absolute;z-index:2;inset:auto 0 0;padding:clamp(18px,2vw,34px) var(--pad) clamp(18px,1.9vw,32px);display:flex;justify-content:space-between;align-items:flex-end;gap:clamp(24px,4vw,70px);will-change:transform}
+.hero h1{flex:none;font-size:min(5.5vw,13.5vh);white-space:nowrap;margin-left:-.04em}
+.hero h1 span{display:block}
+.hero .ban div{display:grid;gap:12px;max-width:17em;padding-bottom:.3em}
+.hero .ban .sub{font-size:clamp(17px,1.75vw,28px)}
+.tech{font:700 14px/1.3 "Roboto Mono",monospace;color:var(--violet);white-space:nowrap}
+@media (max-width:1100px){
+ .hero .ban{flex-direction:column;align-items:flex-start;gap:12px}.hero h1{font-size:min(7vw,10vh)}
+ .hero .ban div{max-width:none;padding:0}
+}
+@media (max-width:820px){
+ .hero{height:150vh}
+ .hero .ban{flex-direction:column;align-items:flex-start;gap:14px;padding-block:22px 24px}
+ .hero h1{font-size:min(7.3vw,9vh)}
+ .hero .ban .sub{font-size:20px}
+}
+@media (prefers-reduced-motion:reduce){.hero{height:auto}}
+</style>
+<main>
+<section class="hero" id="inicio">
+  <div class="stick">
+    <video id="reel" src="video/reel.mp4" poster="img/p-reel.webp" muted loop playsinline autoplay aria-label="Reel of work by Alumia Studio"></video>
+    <div class="ban acid" id="ban">
+      <h1><span>Not a generator.</span> <span>A studio.</span></h1>
+      <div><p class="sub">Photos, videos and campaigns for fashion and product brands.</p><span class="tech">[ 100% AI ]</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.serv{padding:clamp(90px,13vw,190px) 0 clamp(70px,10vw,150px)}
+.serv>p{padding:0 var(--pad);max-width:21em;margin-bottom:clamp(44px,6vw,90px)}
+.serv a{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:.17em var(--pad) .05em;text-decoration:none;color:var(--acid);font-size:min(10.4vw,190px);overflow:hidden}
+.serv a small{font:600 17px/1.35 Inter,sans-serif;letter-spacing:0;text-transform:none;color:var(--white);text-align:right;flex:none;max-width:11em;white-space:normal;transition:opacity .1s}
+.serv a img{position:absolute;right:var(--pad);top:50%;width:min(18.5vw,340px);aspect-ratio:2/1;object-fit:cover;translate:0 -50%;clip-path:polygon(0.0% 50.0%,6.2% 38.3%,12.5% 28.1%,18.8% 19.5%,25.0% 12.5%,31.2% 7.0%,37.5% 3.1%,43.8% 0.8%,50.0% 0.0%,56.2% 0.8%,62.5% 3.1%,68.8% 7.0%,75.0% 12.5%,81.2% 19.5%,87.5% 28.1%,93.8% 38.3%,100.0% 50.0%,93.8% 61.7%,87.5% 71.9%,81.2% 80.5%,75.0% 87.5%,68.8% 93.0%,62.5% 96.9%,56.2% 99.2%,50.0% 100.0%,43.8% 99.2%,37.5% 96.9%,31.2% 93.0%,25.0% 87.5%,18.8% 80.5%,12.5% 71.9%,6.2% 61.7%);opacity:0;scale:1 0;transition:scale .35s cubic-bezier(.2,.7,.2,1),opacity .1s}
+@media (hover:hover){.serv a:hover{background:var(--acid);color:var(--violet)}.serv a:hover small{opacity:0}.serv a:hover img{opacity:1;scale:1 1}}
+@media (max-width:1100px) and (min-width:821px){.serv a{font-size:9.6vw}}
+@media (max-width:820px){.serv a{flex-direction:column;align-items:flex-start;gap:8px;font-size:12.7vw;padding-block:12px}.serv a small{text-align:left;max-width:none}.serv a img{display:none}}
+</style>
+<section class="serv" aria-label="Services">
+  <p class="sub">We work with artificial intelligence and real studio direction: casting, light, framing and editing. Pick where to start.</p>
+  <a class="big" href="#campanas">Campaigns<img src="img/oura-camp-4.webp" alt="" loading="lazy"><small>Cavalier, Oura</small></a>
+  <a class="big" href="#ecommerce">E-commerce<img src="img/oura-ec-1.webp" alt="" loading="lazy" style="object-position:50% 12%"><small>Armesto, Cavalier, Oura, Grange</small></a>
+  <a class="big" href="#social">Social<img src="img/pub-4.webp" alt="" loading="lazy" style="object-position:50% 45%"><small>Xtrem, Public, Las Brujitas</small></a>
+  <a class="big" href="book-en.html">Book<img src="img/b-juana-1.webp" alt="" loading="lazy" style="object-position:50% 22%"><small>Eight AI models for your campaign</small></a>
+</section>
+
+<style>
+.split{position:relative}
+.split .stick{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;background:var(--deep)}
+
+.half{position:absolute;top:0;bottom:0;width:50%;overflow:hidden}.half.l{left:0}.half.r{right:0}
+.half div{position:absolute;inset:0;overflow:hidden}
+.half img{width:100%;height:116%;object-fit:cover;object-position:50% 30%;will-change:transform}
+.half video{width:100%;height:116%;object-fit:cover;object-position:85% 0!important;will-change:transform}
+.tag{position:absolute;z-index:5;left:50%;top:50%;translate:-50% -50%;width:min(420px,30vw);height:236px}
+.tag button{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;text-align:left;padding:20px 22px;background:var(--acid);color:var(--violet);width:100%}
+.tag .big{font-size:clamp(32px,3.7vw,56px)}
+.tag b{font-weight:600}.tag u{font-weight:600;text-underline-offset:4px;text-decoration-thickness:2px}
+.tag button:hover{background:var(--white)}
+@media (max-width:820px){
+ .split{height:auto!important}
+ .split .stick{position:static;height:auto;overflow:visible;background:none}
+ .half,.tag{display:none}
+ .mcard{position:sticky;top:0;display:block;width:100%;height:100svh;overflow:hidden;text-align:left}
+ .mcard img{width:100%;height:100%;object-fit:cover}
+ .mcard span{position:absolute;left:var(--pad);right:var(--pad);bottom:24px;background:var(--acid);color:var(--violet);padding:16px 18px;display:flex;flex-direction:column;gap:12px;font-weight:600}
+ .mcard .big{font-size:12vw}
+}
+@media (min-width:821px){.mcard{display:none}}
+.film{position:relative;height:100vh;overflow:hidden;background:var(--deep)}
+.film video{position:absolute;left:0;top:-4%;width:100%;height:111%;object-fit:cover;object-position:50% 20%;will-change:transform}
+.film button{position:absolute;inset:0;width:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start;text-align:left;padding:var(--pad);gap:14px;color:var(--acid)}
+.film .big{font-size:min(17vw,290px);will-change:transform}
+.film i{font-style:normal;font-weight:600;color:var(--white);text-shadow:0 0 14px rgba(75,19,117,.9)}
+.film i u{text-underline-offset:4px;text-decoration-thickness:2px}
+.film.r button{align-items:flex-end;text-align:right}
+@media (max-width:820px){.film{height:86svh}.film .big{font-size:17.6vw}}
+</style>
+<style>
+.cam{background:var(--acid);color:var(--violet);padding:clamp(80px,10vw,160px) var(--pad) clamp(50px,6vw,100px);display:grid;gap:clamp(24px,3vw,44px)}
+.cam h2{font-size:min(12.7vw,300px);margin-left:-.04em}
+@media (max-width:820px){.cam h2{font-size:14vw}}
+</style>
+<section id="campanas" aria-label="Campaigns">
+  <div class="cam"><h2>Campaigns</h2>
+  <div class="phr"><p class="big"><span>The location</span><span>is on us.</span></p><p class="sub">Countryside, open road, coast or a barn in Córdoba. Your clothes, wherever you picture them.</p></div></div>
+  <div class="split" id="split"><div class="stick"><div class="half l"></div><div class="half r"></div><div class="tag"></div></div></div>
+  <div class="film" data-film><video data-src="video/cavalier-cordoba.mp4" poster="img/p-cavalier-cordoba.webp" muted loop playsinline aria-label="Cavalier campaign in Córdoba"></video>
+    <button data-g="cordoba"><span class="big">Córdoba</span><i>Cavalier, autumn 2026. <u>See the campaign</u></i></button></div>
+  <div class="film r" data-film><video data-src="video/oura-verano.mp4" poster="img/p-oura-verano.webp" muted loop playsinline aria-label="Oura summer campaign"></video>
+    <button data-g="oura"><span class="big">Summer</span><i>Oura, spring-summer 2026. <u>See the campaign</u></i></button></div>
+</section>
+
+<style>
+.ec{padding:clamp(80px,10vw,160px) 0 0;position:relative}
+.ec .top{padding:0 var(--pad);display:grid;gap:clamp(24px,3vw,44px)}
+.ec h2,.soc h2{font-size:min(12.7vw,300px);margin-left:-.04em}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1vw,16px);padding:0 var(--pad)}
+.names{position:sticky;top:0;z-index:6;background:var(--acid);padding-top:74px;padding-bottom:12px;margin-top:clamp(20px,3vw,50px)}
+.names button{display:flex;justify-content:space-between;align-items:baseline;gap:10px;text-align:left;width:100%}
+.names .big{font-size:clamp(17px,1.95vw,38px);white-space:nowrap}
+.names u{font-weight:600;font-size:15px;text-underline-offset:4px;text-decoration-thickness:2px}
+@media (max-width:1000px){.names u{display:none}}
+.wall{overflow:clip;align-items:start}
+.col{display:grid;gap:clamp(8px,1vw,16px);will-change:transform}
+.col button{display:block;width:100%;aspect-ratio:2/3;overflow:hidden;background:var(--violet)}
+.col img,.col video{width:100%;height:100%;object-fit:cover;transition:scale .5s cubic-bezier(.2,.7,.2,1)}
+.col button:hover>*{scale:1.05}
+.col h3{display:none}
+@media (max-width:820px){
+ .ec{padding-bottom:70px}.names{display:none}.ec .top{margin-bottom:46px}
+ .cols.wall{display:block;padding:0;overflow:visible}
+ .col{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);padding:0 var(--pad);margin-bottom:44px;transform:none!important;scrollbar-width:none}
+ .col button{flex:0 0 64vw;scroll-snap-align:start}
+ .mh{display:flex!important;justify-content:space-between;align-items:baseline;padding:0 var(--pad) 12px;width:100%}
+ .mh .big{font-size:9vw}.mh u{font-weight:600;text-underline-offset:4px}
+}
+.mh{display:none}
+</style>
+<section class="ec acid" id="ecommerce">
+  <div class="top"><h2>E-commerce</h2>
+  <div class="phr"><p class="big"><span>Same face. Same light.</span><span>The whole collection.</span></p><p class="sub">Full catalogs, with the product exactly as it is.</p></div></div>
+  <div class="cols names" id="names"></div>
+  <div class="cols wall" id="wall"></div>
+</section>
+
+<style>
+.soc{padding:clamp(80px,10vw,160px) 0 clamp(70px,9vw,140px)}
+.soc .top{padding:0 var(--pad);display:flex;justify-content:space-between;align-items:flex-end;gap:clamp(24px,3vw,44px) 24px;flex-wrap:wrap;color:var(--acid);margin-bottom:clamp(30px,4vw,60px)}
+.soc h2{flex:0 0 100%}
+.arrows{display:flex;gap:8px}
+.arrows button{width:58px;height:58px;border:3px solid var(--acid);border-radius:50%;display:grid;place-items:center}
+.arrows button:hover{background:var(--acid);color:var(--violet)}
+.arrows svg{width:24px;fill:none;stroke:currentColor;stroke-width:3}
+.rail{display:flex;gap:clamp(10px,1.2vw,20px);overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);padding:0 var(--pad);scrollbar-width:none}
+.rail::-webkit-scrollbar,.col::-webkit-scrollbar,.shots::-webkit-scrollbar{display:none}
+.rail figure{flex:none;scroll-snap-align:start;position:relative}
+.rail .m{height:min(74vh,720px);aspect-ratio:var(--r);overflow:hidden;background:var(--deep);max-width:86vw;position:relative}
+.rail .m>*:first-child{width:112%;max-width:none;height:100%;object-fit:cover;will-change:transform}
+.rail figcaption{padding-top:12px;font-weight:600}
+.snd{position:absolute;right:10px;bottom:10px;height:44px;padding:0 14px;background:var(--acid);color:var(--violet);font-weight:600;font-size:15px;border-radius:8px}
+@media (max-width:820px){.rail .m{height:64svh}}
+</style>
+<section class="soc" id="social">
+  <div class="top"><h2>Social</h2><div class="phr"><p class="big"><span>Made to stop</span><span>the scroll.</span></p><p class="sub">Reels, posts and launches.</p></div><div class="arrows"><button id="prev" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button><button id="next" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button></div></div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Social media pieces"></div>
+</section>
+
+<style>
+.bk .top{padding:0 var(--pad);display:flex;justify-content:space-between;align-items:flex-end;gap:24px 60px;flex-wrap:wrap;margin-bottom:clamp(30px,4vw,60px)}
+.bk h2{font-size:min(19vw,360px);margin-left:-.05em;color:var(--acid)}
+.bk h2{flex:0 0 100%}
+.bk .phr{color:var(--acid)}
+.bk .top div:not(.phr){max-width:21em;display:grid;gap:22px;justify-items:start}
+.bk .go{display:inline-flex;align-items:center;min-height:60px;padding:8px 22px;background:var(--acid);color:var(--violet);font-size:clamp(20px,1.9vw,30px);text-decoration:none}
+.bk .go:hover{background:var(--white)}
+.eyes{display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.eyes a{position:relative;aspect-ratio:2.5;overflow:hidden;background:var(--deep)}
+.eyes img{position:absolute;left:50%;top:50%;width:calc(var(--w)*100%);max-width:none;transform:translate(calc(var(--x)*-100%),calc(var(--y)*-100%));transition:opacity .25s}
+.eyes span{position:absolute;left:14px;bottom:10px;color:var(--acid);font-size:clamp(20px,2.3vw,42px)}
+.eyes a:hover .duo,.eyes a:focus-visible .duo{opacity:0}
+.eyes a:focus-visible{outline-offset:-4px}
+@media (max-width:820px){.eyes{grid-template-columns:repeat(2,minmax(0,1fr))}.bk h2{font-size:28vw}}
+</style>
+<section class="bk" id="book">
+  <div class="top"><h2>Book</h2><div class="phr"><p class="big"><span>Your next campaign</span><span>is already cast.</span></p></div><div><p class="sub">Eight AI models, ready for campaigns, <span style="white-space:nowrap">e-commerce</span> and video.</p><a class="go big" href="book-en.html">See the book</a></div></div>
+  <div class="eyes"><a href="book-en.html#mili" style="--x:0.367;--y:0.267;--w:1.362"><img src="img/b-mili-1.webp" alt="" loading="lazy"><img class="duo" src="img/d-mili.webp" alt="" loading="lazy"><span class="big">Mili</span></a><a href="book-en.html#ambar" style="--x:0.45;--y:0.257;--w:1.504"><img src="img/b-ambar-1.webp" alt="" loading="lazy"><img class="duo" src="img/d-ambar.webp" alt="" loading="lazy"><span class="big">Ambar</span></a><a href="book-en.html#juana" style="--x:0.477;--y:0.276;--w:1.382"><img src="img/b-juana-1.webp" alt="" loading="lazy"><img class="duo" src="img/d-juana.webp" alt="" loading="lazy"><span class="big">Juana</span></a><a href="book-en.html#renata" style="--x:0.498;--y:0.252;--w:1.589"><img src="img/b-renata-2.webp" alt="" loading="lazy"><img class="duo" src="img/d-renata.webp" alt="" loading="lazy"><span class="big">Renata</span></a><a href="book-en.html#lola" style="--x:0.503;--y:0.447;--w:2.297"><img src="img/b-lola-1.webp" alt="" loading="lazy"><img class="duo" src="img/d-lola.webp" alt="" loading="lazy"><span class="big">Lola</span></a><a href="book-en.html#benedicta" style="--x:0.413;--y:0.227;--w:1.604"><img src="img/b-benedicta-1.webp" alt="" loading="lazy"><img class="duo" src="img/d-benedicta.webp" alt="" loading="lazy"><span class="big">Benedicta</span></a><a href="book-en.html#elena" style="--x:0.516;--y:0.204;--w:2.237"><img src="img/b-elena-10.webp" alt="" loading="lazy"><img class="duo" src="img/d-elena.webp" alt="" loading="lazy"><span class="big">Elena</span></a><a href="book-en.html#cande" style="--x:0.475;--y:0.24;--w:2.378"><img src="img/b-cande-2.webp" alt="" loading="lazy"><img class="duo" src="img/d-cande.webp" alt="" loading="lazy"><span class="big">Cande</span></a></div>
+</section>
+
+<style>
+.cli{padding:clamp(54px,6vw,96px) 0;overflow:hidden}
+.cli h2{font:700 clamp(22px,2.5vw,38px)/1.1 "League Spartan",sans-serif;letter-spacing:-.015em;text-transform:none;padding:0 var(--pad);margin-bottom:clamp(30px,4vw,60px)}
+.belt{display:flex;width:max-content;animation:belt 38s linear infinite}
+.belt:hover{animation-play-state:paused}
+.belt ul{display:flex;align-items:center;list-style:none;padding:0;flex:none}
+.belt li{flex:none;margin-right:clamp(50px,6.5vw,110px);height:96px;display:flex;align-items:center}
+.belt img{height:var(--h);width:auto}
+.belt span{font:400 46px/1 "Archivo Black",sans-serif;letter-spacing:-.045em;white-space:nowrap}
+@keyframes belt{from{transform:translateX(-50%)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){.belt{width:auto}.belt ul{flex-wrap:wrap;padding:0 var(--pad)}.belt ul+ul{display:none}}
+</style>
+<section class="cli acid" id="clientes">
+  <h2>Brands we work with</h2>
+  <div class="belt" id="belt"></div>
+</section>
+
+<style>
+.con{overflow-x:clip;padding:clamp(90px,12vw,190px) var(--pad) 26px;color:var(--acid);min-height:100vh;display:flex;flex-direction:column;justify-content:space-between;gap:70px}
+.con h2{font-size:min(15.6vw,300px);margin-left:-.04em}
+.con h2 span{display:block;will-change:transform}
+.con ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:18px 60px;align-items:center}
+.con li{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.con a{text-underline-offset:6px;text-decoration-thickness:2px}.con a:hover{color:var(--white)}
+.con button{height:44px;padding:0 16px;background:var(--acid);color:var(--violet);font-weight:600;border-radius:8px}
+.con footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--white);font-size:15px}
+</style>
+<section class="con" id="contacto">
+  <h2><span data-x="-1">Bring</span><span data-x="1">your idea.</span></h2>
+  <ul class="sub"><li><a href="mailto:felipe@alumiastudio.net">felipe@alumiastudio.net</a><button id="copy">Copy email</button></li><li><a href="https://www.instagram.com/alumia_studio/">@alumia_studio</a></li></ul>
+  <footer><span>Buenos Aires, since 2024</span><a href="#inicio">Back to top</a></footer>
+</section>
+</main>
+
+<style>
+dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:var(--violet);color:var(--white);overflow:hidden}
+dialog[open]{display:flex;flex-direction:column}
+.gh{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px var(--pad);color:var(--acid)}
+.gh .big{font-size:clamp(28px,4vw,60px)}.gh p{font-weight:600;color:var(--white)}
+.gh .t{display:flex;align-items:baseline;gap:6px 20px;flex-wrap:wrap}
+.gh .arrows{flex:none}.gh .arrows button{width:48px;height:48px}
+.shots{flex:1;min-height:0;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);padding:0 var(--pad) 24px;scrollbar-width:none}
+.shots>*{height:100%;width:auto;max-width:none;flex:none;scroll-snap-align:start;background:var(--deep)}
+.shots video[src*="campo-"]{aspect-ratio:1792/2400;object-fit:cover!important}
+@media (max-width:820px){.shots{align-items:center}.shots>*{height:auto;width:84vw;max-height:100%;object-fit:contain;background:none}.gh .nx{display:none!important}}
+</style>
+<dialog id="dlg" aria-labelledby="gt"><div class="gh"><div class="t"><h2 class="big" id="gt"></h2><p id="gp"></p></div><div class="arrows"><button class="nx" data-d="-1" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button><button class="nx" data-d="1" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button><button id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div></div><div class="shots" id="shots" tabindex="0"></div></dialog>
+
+<script>
+{
+/* ───────── CONTENIDO: para cambiar fotos o videos, editá estas listas ─────────
+   Las fotos van en /img (sin escribir .webp) y los videos en /video, con "v:" adelante. */
+const seq=(n,k)=>Array.from({length:k},(_,i)=>n+'-'+(i+1));
+const G={
+  caballos:{t:'Horse country',c:'Cavalier',m:['cav-tordillo','v:campo-dos-caballos','cav-caballos-3','v:campo-caricia','cav-caballos-9','v:campo-buzo','cav-caballos-6','cav-caballos-5']},
+  ruta:{t:'Open road',c:'Cavalier',m:['cav-ruta-9','cav-ruta-6','cav-ruta-3','cav-ruta-5','cav-ruta-1','cav-ruta-4','cav-ruta-8','cav-ruta-2','cav-ruta-7']},
+  rodeo:{t:'Rodeo',c:'Cavalier',m:['cav-rodeo-11','cav-rodeo-12','cav-rodeo-13','cav-rodeo-14','cav-rodeo-15','cav-rodeo-16','cav-rodeo-17','cav-rodeo-18','cav-rodeo-19','cav-rodeo-20']},
+  cordoba:{t:'Córdoba',c:'Cavalier',m:['v:cavalier-cordoba']},
+  oura:{t:'Summer',c:'Oura',m:['v:oura-verano','oura-camp-9','oura-camp-2','oura-camp-7','v:oura-naranja','oura-camp-4','oura-camp-3','v:oura-coral','oura-camp-5']},
+  ecArmesto:{t:'Armesto',c:'E-commerce',m:['v:armesto-1','arm-1','arm-3','v:armesto-2','arm-2','v:armesto-3','arm-7','arm-5','v:armesto-4','arm-6']},
+  ecCavalier:{t:'Cavalier',c:'E-commerce',m:['cav-ec-11','cav-ec-12','cav-ec-13','cav-ec-14','cav-ec-15','cav-ec-16','cav-ec-17','cav-ec-18','cav-ec-19','cav-ec-20']},
+  ecOura:{t:'Oura',c:'E-commerce',m:['oura-ec-1','v:oura-1','oura-ec-2','oura-ec-3','v:oura-2','oura-ec-4','oura-ec-5']},
+  ecGrange:{t:'Grange',c:'E-commerce',m:seq('gra',7)}
+};
+const SPLIT=['caballos','ruta','rodeo'];
+const SPLIT_IMG={};           // el resto usa sus dos primeras fotos
+const COLS=['ecArmesto','ecCavalier','ecOura','ecGrange'];
+const SOCIAL=[['v:xtrem-1','Xtrem',.5625],['v:public-3','Public',.543],['v:brujitas-1','Las Brujitas',.5625],['v:xtrem-2','Xtrem',.5625],['v:public-4','Public',.574],['v:brujitas-2','Las Brujitas',.5625],['v:xtrem-3','Xtrem',.5625]];
+/* Logos: con archivo usa [archivo, alto en px]; sin archivo muestra el nombre. */
+const LOGOS=[['Armesto','logo-armesto.png',50],['Cavalier','logo-cavalier.png',84],['Oura','logo-oura.svg',44],['Grange','logo-grange.png',92],['Xtrem','logo-xtrem.png',92],['Public','logo-public.png',92],['Las Brujitas','logo-brujitas.png',72],['Sasha Gats','logo-sasha.png',52]];
+
+/* ───────── armado ───────── */
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const small=matchMedia('(max-width:820px)');
+const media=(k,alt,eager)=>k.startsWith('v:')
+  ?`<video data-src="video/${k.slice(2)}.mp4" poster="img/p-${k.slice(2)}.webp" muted loop playsinline preload="none" aria-label="Video: ${alt}"></video>`
+  :`<img src="img/${k}.webp" alt="${alt}" ${eager?'':'loading="lazy"'} decoding="async">`;
+
+const two=id=>SPLIT_IMG[id]||G[id].m.slice(0,2);
+for(const [i,cl] of ['l','r'].entries()) $('.half.'+cl).innerHTML=SPLIT.map(id=>`<div>${media(two(id)[i],`${G[id].t} campaign, ${G[id].c}`)}</div>`).join('');
+$('.tag').innerHTML=SPLIT.map(id=>`<button data-g="${id}"><b>${G[id].c}</b><span class="big">${G[id].t}</span><u>See the campaign</u></button>`).join('');
+$('#split').insertAdjacentHTML('beforeend',SPLIT.flatMap(id=>two(id).slice(0,1).map((m,i)=>`<button class="mcard" data-g="${id}">${media(m,`${G[id].t} campaign, ${G[id].c}`)}${i?'':`<span><b>${G[id].c}</b><span class="big" style="position:static;padding:0;display:block">${G[id].t}</span><u>See the campaign</u></span>`}</button>`)).join(''));
+$('#names').innerHTML=COLS.map(id=>`<button data-g="${id}"><span class="big">${G[id].t}</span><u>See all</u></button>`).join('');
+$('#wall').innerHTML=COLS.map(id=>`<div><button class="mh" data-g="${id}"><span class="big">${G[id].t}</span><u>See all</u></button><div class="col">${G[id].m.slice(0,6).map((m,i)=>`<button data-g="${id}" data-i="${i}" aria-label="Open the ${G[id].t} selection, piece ${i+1}">${media(m,`${G[id].t} e-commerce`)}</button>`).join('')}</div></div>`).join('');
+$('#rail').innerHTML=SOCIAL.map(([m,c,r])=>`<figure><div class="m" style="--r:${r}">${media(m,`Social content for ${c}`)}${m.startsWith('v:')?'<button class="snd" aria-pressed="false">Sound on</button>':''}</div><figcaption>${c}</figcaption></figure>`).join('');
+const li=LOGOS.map(([n,f,h])=>`<li>${f?`<img src="img/${f}" alt="${n}" style="--h:${h}px">`:`<span>${n}</span>`}</li>`).join('');
+$('#belt').innerHTML=`<ul>${li}</ul><ul aria-hidden="true">${li}</ul>`.repeat(2).replace(/<\/ul><ul>/,'</ul><ul aria-hidden="true">');
+
+/* videos: se bajan cuando están cerca y corren solo si se ven */
+const near=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!v.src){v.src=v.dataset.src;near.unobserve(v)}}),{rootMargin:'70% 60%'});
+const seen=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting&&!calm){if(!v.src&&v.dataset.src)v.src=v.dataset.src;v.play().catch(()=>{})}else v.pause()}),{threshold:.15});
+const watch=v=>{if(v.dataset.src)near.observe(v);seen.observe(v)};
+$$('video').forEach(watch);
+if(calm)$('#reel').removeAttribute('autoplay');
+
+/* sonido en las piezas de social, de a una */
+$('#rail').addEventListener('click',e=>{const b=e.target.closest('.snd');if(!b)return;const v=b.parentNode.querySelector('video'),on=v.muted;
+  $$('.snd').forEach(o=>{o.textContent='Sound on';o.setAttribute('aria-pressed','false');o.parentNode.querySelector('video').muted=true});
+  if(on){v.muted=false;v.currentTime=0;v.play().catch(()=>{});b.textContent='Mute';b.setAttribute('aria-pressed','true')}});
+const step=(el,d)=>el.scrollBy({left:d*el.clientWidth*.7,behavior:calm?'auto':'smooth'});
+$('#prev').onclick=()=>step($('#rail'),-1);$('#next').onclick=()=>step($('#rail'),1);
+
+/* galería */
+const dlg=$('#dlg'),shots=$('#shots');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;const g=G[b.dataset.g];
+  $('#gt').textContent=g.t;$('#gp').textContent=g.c;
+  shots.innerHTML=g.m.map((m,i)=>media(m,`${g.t}, ${g.c}, piece ${i+1}`)).join('');
+  shots.querySelectorAll('video').forEach(v=>{v.controls=true;watch(v)});
+  document.documentElement.style.overflow='hidden';dlg.showModal();shots.scrollLeft=0;shots.focus({preventScroll:true});
+  const t=shots.children[+b.dataset.i||0],im=[...shots.querySelectorAll('img')];im.forEach(x=>x.loading='eager');
+  if(+b.dataset.i)Promise.all(im.map(x=>x.decode().catch(()=>{}))).then(()=>t.isConnected&&t.scrollIntoView({inline:'start',block:'nearest',behavior:'auto'}))});
+dlg.addEventListener('close',()=>{shots.innerHTML='';document.documentElement.style.overflow=''});
+$('#close').onclick=()=>dlg.close();
+$$('.nx').forEach(b=>b.onclick=()=>step(shots,+b.dataset.d));
+for(const el of [shots,$('#rail')])el.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d&&e.target===el){e.preventDefault();step(el,d)}});
+
+/* menú del celular y mail */
+const nav=$('#nav'),mb=$('#menu'),tog=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'};
+mb.onclick=()=>tog(!nav.classList.contains('open'));$('#links').onclick=()=>tog(false);
+addEventListener('keydown',e=>e.key==='Escape'&&tog(false));
+$('#copy').onclick=async e=>{try{await navigator.clipboard.writeText('felipe@alumiastudio.net');e.target.textContent='Copied'}catch{e.target.textContent='Select it and copy'}setTimeout(()=>e.target.textContent='Copy email',2000)};
+
+/* ───────── movimiento ───────── */
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ease=x=>x<.5?4*x*x*x:1-(-2*x+2)**3/2,mix=(a,b,t)=>a+(b-a)*t;
+const hero=$('.hero'),ban=$('#ban');
+const split=$('#split'),L=[...$('.half.l').children],R=[...$('.half.r').children],T=[...$('.tag').children];
+split.style.height=SPLIT.length*95+'vh';
+const wall=$('#wall'),cols=$$('.col'),speed=[0,-.16,-.05,-.22];
+const films=$$('[data-film]'),con=$('.con'),conX=$$('.con [data-x]'),railM=$$('.rail .m');
+let W,H,B,sy=scrollY,last=0;
+const measure=()=>{W=hero.firstElementChild.clientWidth;H=hero.firstElementChild.clientHeight;B=ban.offsetHeight;last=-1};
+/* al bajar, la franja se va y el video queda solo a pantalla completa */
+const drawHero=y=>{if(!calm)ban.style.transform=`translateY(${ease(clamp(y/((hero.offsetHeight-H)*.8)))*B}px)`};
+const draw=()=>{const y=sy;
+  if(y<hero.offsetHeight)drawHero(y);
+  const r=split.getBoundingClientRect();
+  if(!small.matches&&r.top<H&&r.bottom>0){const n=SPLIT.length,q=clamp(-r.top/(r.height-H))*(n-1);
+    for(let i=0;i<n;i++){const f=i?ease(clamp((q-i+1-.18)/.64)):1,h=(1-f)*100,on=f>0&&(i===n-1||ease(clamp((q-i-.18)/.64))<1);
+      L[i].style.clipPath=`inset(${h}% 0 0 0)`;R[i].style.clipPath=`inset(0 0 ${h}% 0)`;T[i].style.clipPath=`inset(${h}% 0 0 0)`;
+      L[i].style.visibility=R[i].style.visibility=T[i].style.visibility=on?'visible':'hidden';
+      const d=clamp((q-i+1)/2)*13.8;L[i].firstElementChild.style.transform=`translateY(${-d*.45}%)`;R[i].firstElementChild.style.transform=`translateY(${(d-13.8)*.3}%)`}}
+  if(calm)return;
+  for(const f of films){const b=f.getBoundingClientRect();if(b.top<H&&b.bottom>0){const q=(b.top+b.height/2-H/2)/(H+b.height)*2;f.firstElementChild.style.transform=`translateY(${-q*3.6}%)`;f.querySelector('.big').style.transform=`translateY(${q*70}px)`}}
+  if(!small.matches){const w=wall.getBoundingClientRect();if(w.top<H&&w.bottom>0){const q=clamp((H-w.top)/(w.height+H));cols.forEach((c,i)=>c.style.transform=`translateY(${speed[i]*c.dataset.h*q}px)`)}}
+  for(const m of railM){const b=m.getBoundingClientRect();if(b.right>0&&b.left<W&&b.top<H&&b.bottom>0)m.firstElementChild.style.transform=`translateX(${-clamp(b.left/W,-.5,1)*7-1.8}%)`}
+  const k=con.getBoundingClientRect();if(k.top<H){const q=clamp(k.top/H);conX.forEach(s=>s.style.transform=`translateX(${s.dataset.x*q*22}vw)`)}
+};
+/* el muro corta donde termina la columna más corta, así ninguna deja hueco */
+const fit=()=>{if(small.matches){wall.style.height='';return}cols.forEach(c=>c.dataset.h=c.offsetHeight);
+  wall.style.height=Math.min(...cols.map((c,i)=>c.offsetHeight*(1+speed[i])))+'px'};
+const loop=()=>{const t=scrollY,n=calm||Math.abs(t-sy)<.4||Math.abs(t-sy)>H*2.5?t:sy+(t-sy)*.2;
+  if(n!==last){sy=last=n;draw()}
+  requestAnimationFrame(loop)};
+const resize=()=>{measure();fit();last=-1};
+addEventListener('resize',resize);$('#rail').addEventListener('scroll',()=>last=-1,{passive:true});
+resize();document.fonts.ready.then(resize);requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
