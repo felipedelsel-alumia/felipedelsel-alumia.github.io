@@ -109,7 +109,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 <section class="serv" aria-label="Services">
   <p class="sub">We work with artificial intelligence and real studio direction: casting, light, framing and editing. Pick where to start.</p>
   <a class="big" href="#campanas">Campaigns<img src="img/oura-camp-4.webp" alt="" loading="lazy"><small>Cavalier, Oura</small></a>
-  <a class="big" href="#ecommerce">E-commerce<img src="img/oura-ec-1.webp" alt="" loading="lazy" style="object-position:50% 12%"><small>Armesto, Cavalier, Oura, Grange</small></a>
+  <a class="big" href="#ecommerce">E-commerce<img src="img/oura-ec-1.webp" alt="" loading="lazy" style="object-position:50% 12%"><small>Armesto, Cavalier, Oura</small></a>
   <a class="big" href="#social">Social<img src="img/pub-4.webp" alt="" loading="lazy" style="object-position:50% 45%"><small>Xtrem, Public, Las Brujitas</small></a>
   <a class="big" href="book-en.html">Book<img src="img/b-juana-1.webp" alt="" loading="lazy" style="object-position:50% 22%"><small>Eight AI models for your campaign</small></a>
 </section>
@@ -165,7 +165,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .ec{padding:clamp(80px,10vw,160px) 0 0;position:relative}
 .ec .top{padding:0 var(--pad);display:grid;gap:clamp(24px,3vw,44px)}
 .ec h2,.soc h2{font-size:min(12.7vw,300px);margin-left:-.04em}
-.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(8px,1vw,16px);padding:0 var(--pad)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1vw,16px);padding:0 var(--pad)}
 .names{position:sticky;top:0;z-index:6;background:var(--acid);padding-top:74px;padding-bottom:12px;margin-top:clamp(20px,3vw,50px)}
 .names button{display:flex;justify-content:space-between;align-items:baseline;gap:10px;text-align:left;width:100%}
 .names .big{font-size:clamp(17px,1.95vw,38px);white-space:nowrap}
@@ -298,15 +298,14 @@ const G={
   oura:{t:'Summer',c:'Oura',m:['v:oura-verano','oura-camp-9','oura-camp-2','oura-camp-7','v:oura-naranja','oura-camp-4','oura-camp-3','v:oura-coral','oura-camp-5']},
   ecArmesto:{t:'Armesto',c:'E-commerce',m:['v:armesto-1','arm-1','arm-3','v:armesto-2','arm-2','v:armesto-3','arm-7','arm-5','v:armesto-4','arm-6']},
   ecCavalier:{t:'Cavalier',c:'E-commerce',m:['cav-ec-11','cav-ec-12','cav-ec-13','cav-ec-14','cav-ec-15','cav-ec-16','cav-ec-17','cav-ec-18','cav-ec-19','cav-ec-20']},
-  ecOura:{t:'Oura',c:'E-commerce',m:['oura-ec-1','v:oura-1','oura-ec-2','oura-ec-3','v:oura-2','oura-ec-4','oura-ec-5']},
-  ecGrange:{t:'Grange',c:'E-commerce',m:['v:grange-tigre','gra-3','v:grange-mar','gra-6','v:grange-paseo','gra-5','gra-7']}
+  ecOura:{t:'Oura',c:'E-commerce',m:['oura-ec-1','v:oura-1','oura-ec-2','oura-ec-3','v:oura-2','oura-ec-4','oura-ec-5']}
 };
 const SPLIT=['caballos','ruta','rodeo'];
 const SPLIT_IMG={};           // el resto usa sus dos primeras fotos
-const COLS=['ecArmesto','ecCavalier','ecOura','ecGrange'];
+const COLS=['ecArmesto','ecCavalier','ecOura'];
 const SOCIAL=[['v:xtrem-1','Xtrem',.5625],['v:public-3','Public',.543],['v:brujitas-1','Las Brujitas',.5625],['v:xtrem-2','Xtrem',.5625],['v:public-4','Public',.574],['v:brujitas-2','Las Brujitas',.5625],['v:xtrem-3','Xtrem',.5625]];
 /* Logos: con archivo usa [archivo, alto en px]; sin archivo muestra el nombre. */
-const LOGOS=[['Armesto','logo-armesto.png',50],['Cavalier','logo-cavalier.png',84],['Oura','logo-oura.svg',44],['Grange','logo-grange.png',92],['Xtrem','logo-xtrem.png',92],['Public','logo-public.png',92],['Las Brujitas','logo-brujitas.png',72],['Sasha Gats','logo-sasha.png',52]];
+const LOGOS=[['Armesto','logo-armesto.png',50],['Cavalier','logo-cavalier.png',84],['Oura','logo-oura.svg',44],['Xtrem','logo-xtrem.png',92],['Public','logo-public.png',92],['Las Brujitas','logo-brujitas.png',72],['Sasha Gats','logo-sasha.png',52]];
 
 /* ───────── armado ───────── */
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -365,7 +364,7 @@ const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ease=x=>x<.5?4*x*x*x:1-(-2*x+
 const hero=$('.hero'),ban=$('#ban');
 const split=$('#split'),L=[...$('.half.l').children],R=[...$('.half.r').children],T=[...$('.tag').children];
 split.style.height=SPLIT.length*95+'vh';
-const wall=$('#wall'),cols=$$('.col'),speed=[0,-.16,-.05,-.22];
+const wall=$('#wall'),cols=$$('.col'),speed=[0,-.16,-.05];
 const films=$$('[data-film]'),con=$('.con'),conX=$$('.con [data-x]'),railM=$$('.rail .m');
 let W,H,B,sy=scrollY,last=0;
 const measure=()=>{W=hero.firstElementChild.clientWidth;H=hero.firstElementChild.clientHeight;B=ban.offsetHeight;last=-1};
