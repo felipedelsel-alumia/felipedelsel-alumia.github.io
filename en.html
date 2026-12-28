@@ -59,7 +59,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   <a class="logo" href="#inicio" aria-label="Alumia Studio, back to top"><img src="img/alumia-verde.png" alt="Alumia Studio" width="1080" height="131"></a>
   <button id="menu" aria-expanded="false" aria-controls="links">Menu</button>
   <nav id="links" aria-label="Sections">
-    <a href="#campanas">Campaigns</a><a href="#ecommerce">E-commerce</a><a href="#social">Social</a><a href="book-en.html">Book</a><a href="#clientes">Clients</a><a href="#contacto">Contact</a><a class="lang" href="index.html" hreflang="es" lang="es" aria-label="Versión en español">ES</a>
+    <a href="#campanas">Campaigns</a><a href="#ecommerce">E-commerce</a><a href="#social">Social</a><a href="book-en.html">Book</a><a href="#clientes">Brands</a><a href="#contacto">Contact</a><a class="lang" href="index.html" hreflang="es" lang="es" aria-label="Versión en español">ES</a>
   </nav>
 </header>
 
@@ -100,18 +100,17 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .serv{padding:clamp(90px,13vw,190px) 0 clamp(70px,10vw,150px)}
 .serv>p{padding:0 var(--pad);max-width:21em;margin-bottom:clamp(44px,6vw,90px)}
 .serv a{position:relative;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:.17em var(--pad) .05em;text-decoration:none;color:var(--acid);font-size:min(10.4vw,190px);overflow:hidden}
-.serv a small{font:600 17px/1.35 Inter,sans-serif;letter-spacing:0;text-transform:none;color:var(--white);text-align:right;flex:none;max-width:11em;white-space:normal;transition:opacity .1s}
 .serv a img{position:absolute;right:var(--pad);top:50%;width:min(18.5vw,340px);aspect-ratio:2/1;object-fit:cover;translate:0 -50%;clip-path:polygon(0.0% 50.0%,6.2% 38.3%,12.5% 28.1%,18.8% 19.5%,25.0% 12.5%,31.2% 7.0%,37.5% 3.1%,43.8% 0.8%,50.0% 0.0%,56.2% 0.8%,62.5% 3.1%,68.8% 7.0%,75.0% 12.5%,81.2% 19.5%,87.5% 28.1%,93.8% 38.3%,100.0% 50.0%,93.8% 61.7%,87.5% 71.9%,81.2% 80.5%,75.0% 87.5%,68.8% 93.0%,62.5% 96.9%,56.2% 99.2%,50.0% 100.0%,43.8% 99.2%,37.5% 96.9%,31.2% 93.0%,25.0% 87.5%,18.8% 80.5%,12.5% 71.9%,6.2% 61.7%);opacity:0;scale:1 0;transition:scale .35s cubic-bezier(.2,.7,.2,1),opacity .1s}
-@media (hover:hover){.serv a:hover{background:var(--acid);color:var(--violet)}.serv a:hover small{opacity:0}.serv a:hover img{opacity:1;scale:1 1}}
+@media (hover:hover){.serv a:hover{background:var(--acid);color:var(--violet)}.serv a:hover img{opacity:1;scale:1 1}}
 @media (max-width:1100px) and (min-width:821px){.serv a{font-size:9.6vw}}
-@media (max-width:820px){.serv a{flex-direction:column;align-items:flex-start;gap:8px;font-size:12.7vw;padding-block:12px}.serv a small{text-align:left;max-width:none}.serv a img{display:none}}
+@media (max-width:820px){.serv a{flex-direction:column;align-items:flex-start;gap:8px;font-size:12.7vw;padding-block:12px}.serv a img{display:none}}
 </style>
 <section class="serv" aria-label="Services">
   <p class="sub">We work with artificial intelligence and real studio direction: casting, light, framing and editing. Pick where to start.</p>
-  <a class="big" href="#campanas">Campaigns<img src="img/oura-camp-4.webp" alt="" loading="lazy"><small>Cavalier, Oura</small></a>
-  <a class="big" href="#ecommerce">E-commerce<img src="img/oura-ec-1.webp" alt="" loading="lazy" style="object-position:50% 12%"><small>Armesto, Cavalier, Oura</small></a>
-  <a class="big" href="#social">Social<img src="img/pub-4.webp" alt="" loading="lazy" style="object-position:50% 45%"><small>Xtrem, Public, Las Brujitas</small></a>
-  <a class="big" href="book-en.html">Book<img src="img/b-juana-1.webp" alt="" loading="lazy" style="object-position:50% 22%"><small>Eight AI models for your campaign</small></a>
+  <a class="big" href="#campanas">Campaigns<img src="img/oura-camp-4.webp" alt="" loading="lazy"></a>
+  <a class="big" href="#ecommerce">E-commerce<img src="img/oura-ec-1.webp" alt="" loading="lazy" style="object-position:50% 12%"></a>
+  <a class="big" href="#social">Social<img src="img/pub-4.webp" alt="" loading="lazy" style="object-position:50% 45%"></a>
+  <a class="big" href="book-en.html">Book<img src="img/b-juana-1.webp" alt="" loading="lazy" style="object-position:50% 22%"></a>
 </section>
 
 <style>
@@ -122,10 +121,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .half div{position:absolute;inset:0;overflow:hidden}
 .half img{width:100%;height:116%;object-fit:cover;object-position:50% 30%;will-change:transform}
 .half video{width:100%;height:116%;object-fit:cover;object-position:85% 0!important;will-change:transform}
-.tag{position:absolute;z-index:5;left:50%;top:50%;translate:-50% -50%;width:min(420px,30vw);height:236px}
+.tag{position:absolute;z-index:5;left:50%;top:50%;translate:-50% -50%;width:min(420px,30vw);height:190px}
 .tag button{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;text-align:left;padding:20px 22px;background:var(--acid);color:var(--violet);width:100%}
 .tag .big{font-size:clamp(32px,3.7vw,56px)}
-.tag b{font-weight:600}.tag u{font-weight:600;text-underline-offset:4px;text-decoration-thickness:2px}
+.tag u{font-weight:600;text-underline-offset:4px;text-decoration-thickness:2px}
 .tag button:hover{background:var(--white)}
 @media (max-width:820px){
  .split{height:auto!important}
@@ -155,10 +154,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   <div class="cam"><h2>Campaigns</h2>
   <div class="phr"><p class="big"><span>The location</span><span>is on us.</span></p><p class="sub">Countryside, open road, coast or a barn in Córdoba. Your clothes, wherever you picture them.</p></div></div>
   <div class="split" id="split"><div class="stick"><div class="half l"></div><div class="half r"></div><div class="tag"></div></div></div>
-  <div class="film" data-film><video data-src="video/cavalier-cordoba.mp4" poster="img/p-cavalier-cordoba.webp" muted loop playsinline aria-label="Cavalier campaign in Córdoba"></video>
-    <button data-g="cordoba"><span class="big">Córdoba</span><i>Cavalier, autumn 2026. <u>See the campaign</u></i></button></div>
-  <div class="film r" data-film><video data-src="video/oura-verano.mp4" poster="img/p-oura-verano.webp" muted loop playsinline aria-label="Oura summer campaign"></video>
-    <button data-g="oura"><span class="big">Summer</span><i>Oura, spring-summer 2026. <u>See the campaign</u></i></button></div>
+  <div class="film" data-film><video data-src="video/cavalier-cordoba.mp4" poster="img/p-cavalier-cordoba.webp" muted loop playsinline aria-label="Córdoba campaign"></video>
+    <button data-g="cordoba"><span class="big">Córdoba</span><i><u>See the campaign</u></i></button></div>
+  <div class="film r" data-film><video data-src="video/oura-verano.mp4" poster="img/p-oura-verano.webp" muted loop playsinline aria-label="Summer campaign"></video>
+    <button data-g="oura"><span class="big">Summer</span><i><u>See the campaign</u></i></button></div>
 </section>
 
 <style>
@@ -166,31 +165,22 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .ec .top{padding:0 var(--pad);display:grid;gap:clamp(24px,3vw,44px)}
 .ec h2,.soc h2{font-size:min(12.7vw,300px);margin-left:-.04em}
 .cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(8px,1vw,16px);padding:0 var(--pad)}
-.names{position:sticky;top:0;z-index:6;background:var(--acid);padding-top:74px;padding-bottom:12px;margin-top:clamp(20px,3vw,50px)}
-.names button{display:flex;justify-content:space-between;align-items:baseline;gap:10px;text-align:left;width:100%}
-.names .big{font-size:clamp(17px,1.95vw,38px);white-space:nowrap}
-.names u{font-weight:600;font-size:15px;text-underline-offset:4px;text-decoration-thickness:2px}
-@media (max-width:1000px){.names u{display:none}}
-.wall{overflow:clip;align-items:start}
+.wall{overflow:clip;align-items:start;margin-top:clamp(40px,5vw,84px)}
 .col{display:grid;gap:clamp(8px,1vw,16px);will-change:transform}
 .col button{display:block;width:100%;aspect-ratio:2/3;overflow:hidden;background:var(--violet)}
 .col img,.col video{width:100%;height:100%;object-fit:cover;transition:scale .5s cubic-bezier(.2,.7,.2,1)}
 .col button:hover>*{scale:1.05}
 .col h3{display:none}
 @media (max-width:820px){
- .ec{padding-bottom:70px}.names{display:none}.ec .top{margin-bottom:46px}
+ .ec{padding-bottom:70px}
  .cols.wall{display:block;padding:0;overflow:visible}
- .col{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);padding:0 var(--pad);margin-bottom:44px;transform:none!important;scrollbar-width:none}
+ .col{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);padding:0 var(--pad);margin-bottom:10px;transform:none!important;scrollbar-width:none}
  .col button{flex:0 0 64vw;scroll-snap-align:start}
- .mh{display:flex!important;justify-content:space-between;align-items:baseline;padding:0 var(--pad) 12px;width:100%}
- .mh .big{font-size:9vw}.mh u{font-weight:600;text-underline-offset:4px}
 }
-.mh{display:none}
 </style>
 <section class="ec acid" id="ecommerce">
   <div class="top"><h2>E-commerce</h2>
   <div class="phr"><p class="big"><span>Same face. Same light.</span><span>The whole collection.</span></p><p class="sub">Full catalogs, with the product exactly as it is.</p></div></div>
-  <div class="cols names" id="names"></div>
   <div class="cols wall" id="wall"></div>
 </section>
 
@@ -207,7 +197,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .rail figure{flex:none;scroll-snap-align:start;position:relative}
 .rail .m{height:min(74vh,720px);aspect-ratio:var(--r);overflow:hidden;background:var(--deep);max-width:86vw;position:relative}
 .rail .m>*:first-child{width:112%;max-width:none;height:100%;object-fit:cover;will-change:transform}
-.rail figcaption{padding-top:12px;font-weight:600}
 .snd{position:absolute;right:10px;bottom:10px;height:44px;padding:0 14px;background:var(--acid);color:var(--violet);font-weight:600;font-size:15px;border-radius:8px}
 @media (max-width:820px){.rail .m{height:64svh}}
 </style>
@@ -261,12 +250,11 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .con ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:18px 60px;align-items:center}
 .con li{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .con a{text-underline-offset:6px;text-decoration-thickness:2px}.con a:hover{color:var(--white)}
-.con button{height:44px;padding:0 16px;background:var(--acid);color:var(--violet);font-weight:600;border-radius:8px}
 .con footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--white);font-size:15px}
 </style>
 <section class="con" id="contacto">
   <h2><span data-x="-1">Bring</span><span data-x="1">your idea.</span></h2>
-  <ul class="sub"><li><a href="mailto:felipe@alumiastudio.net">felipe@alumiastudio.net</a><button id="copy">Copy email</button></li><li><a href="https://www.instagram.com/alumia_studio/">@alumia_studio</a></li></ul>
+  <ul class="sub"><li><a href="mailto:felipe@alumiastudio.net">felipe@alumiastudio.net</a></li><li><a href="https://www.instagram.com/alumia_studio/">@alumia_studio</a></li></ul>
   <footer><span>Buenos Aires, since 2024</span><a href="#inicio">Back to top</a></footer>
 </section>
 </main>
@@ -275,7 +263,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 dialog{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:0;background:var(--violet);color:var(--white);overflow:hidden}
 dialog[open]{display:flex;flex-direction:column}
 .gh{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px var(--pad);color:var(--acid)}
-.gh .big{font-size:clamp(28px,4vw,60px)}.gh p{font-weight:600;color:var(--white)}
+.gh .big{font-size:clamp(28px,4vw,60px)}
 .gh .t{display:flex;align-items:baseline;gap:6px 20px;flex-wrap:wrap}
 .gh .arrows{flex:none}.gh .arrows button{width:48px;height:48px}
 .shots{flex:1;min-height:0;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:var(--pad);padding:0 var(--pad) 24px;scrollbar-width:none}
@@ -283,7 +271,7 @@ dialog[open]{display:flex;flex-direction:column}
 .shots video[src*="campo-"]{aspect-ratio:1792/2400;object-fit:cover!important}
 @media (max-width:820px){.shots{align-items:center}.shots>*{height:auto;width:84vw;max-height:100%;object-fit:contain;background:none}.gh .nx{display:none!important}}
 </style>
-<dialog id="dlg" aria-labelledby="gt"><div class="gh"><div class="t"><h2 class="big" id="gt"></h2><p id="gp"></p></div><div class="arrows"><button class="nx" data-d="-1" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button><button class="nx" data-d="1" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button><button id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div></div><div class="shots" id="shots" tabindex="0"></div></dialog>
+<dialog id="dlg" aria-labelledby="gt"><div class="gh"><div class="t"><h2 class="big" id="gt"></h2></div><div class="arrows"><button class="nx" data-d="-1" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M20 12H4M11 5l-7 7 7 7"/></svg></button><button class="nx" data-d="1" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M4 12h16M13 5l7 7-7 7"/></svg></button><button id="close" aria-label="Close"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button></div></div><div class="shots" id="shots" tabindex="0"></div></dialog>
 
 <script>
 {
@@ -291,21 +279,22 @@ dialog[open]{display:flex;flex-direction:column}
    Las fotos van en /img (sin escribir .webp) y los videos en /video, con "v:" adelante. */
 const seq=(n,k)=>Array.from({length:k},(_,i)=>n+'-'+(i+1));
 const G={
-  caballos:{t:'Horse country',c:'Cavalier',m:['cav-tordillo','v:campo-dos-caballos','cav-caballos-3','v:campo-caricia','cav-caballos-9','v:campo-buzo','cav-caballos-6','cav-caballos-5']},
-  ruta:{t:'Open road',c:'Cavalier',m:['cav-ruta-9','cav-ruta-6','cav-ruta-3','cav-ruta-5','cav-ruta-1','cav-ruta-4','cav-ruta-8','cav-ruta-2','cav-ruta-7']},
-  rodeo:{t:'Rodeo',c:'Cavalier',m:['cav-rodeo-11','cav-rodeo-12','cav-rodeo-13','cav-rodeo-14','cav-rodeo-15','cav-rodeo-16','cav-rodeo-17','cav-rodeo-18','cav-rodeo-19','cav-rodeo-20']},
-  cordoba:{t:'Córdoba',c:'Cavalier',m:['v:cavalier-cordoba']},
-  oura:{t:'Summer',c:'Oura',m:['v:oura-verano','oura-camp-9','oura-camp-2','oura-camp-7','v:oura-naranja','oura-camp-4','oura-camp-3','v:oura-coral','oura-camp-5']},
-  ecArmesto:{t:'Armesto',c:'E-commerce',m:['v:armesto-1','arm-1','arm-3','v:armesto-2','arm-2','v:armesto-3','arm-7','arm-5','v:armesto-4','arm-6']},
-  ecCavalier:{t:'Cavalier',c:'E-commerce',m:['cav-ec-11','cav-ec-12','cav-ec-13','cav-ec-14','cav-ec-15','cav-ec-16','cav-ec-17','cav-ec-18','cav-ec-19','cav-ec-20']},
-  ecOura:{t:'Oura',c:'E-commerce',m:['oura-ec-1','v:oura-1','oura-ec-2','oura-ec-3','v:oura-2','oura-ec-4','oura-ec-5']}
+  caballos:{t:'Horse country',m:['cav-tordillo','v:campo-dos-caballos','cav-caballos-3','v:campo-caricia','cav-caballos-9','v:campo-buzo','cav-caballos-6','cav-caballos-5']},
+  ruta:{t:'Open road',m:['cav-ruta-9','cav-ruta-6','cav-ruta-3','cav-ruta-5','cav-ruta-1','cav-ruta-4','cav-ruta-8','cav-ruta-2','cav-ruta-7']},
+  rodeo:{t:'Rodeo',m:['cav-rodeo-11','cav-rodeo-12','cav-rodeo-13','cav-rodeo-14','cav-rodeo-15','cav-rodeo-16','cav-rodeo-17','cav-rodeo-18','cav-rodeo-19','cav-rodeo-20']},
+  cordoba:{t:'Córdoba',m:['v:cavalier-cordoba']},
+  oura:{t:'Summer',m:['v:oura-verano','oura-camp-9','oura-camp-2','oura-camp-7','v:oura-naranja','oura-camp-4','oura-camp-3','v:oura-coral','oura-camp-5']},
+  dia:{t:'Day and night',m:['dev-1','dev-2','v:dev-fiesta','dev-4','dev-7','v:dev-costa','dev-5','dev-8','dev-6','dev-10','dev-3','dev-9']},
+  ecOtono:{t:'E-commerce',m:['oura-ot-1','oura-ot-2','oura-ot-3','oura-ot-4','oura-ot-5','oura-ot-6']},
+  ecCavalier:{t:'E-commerce',m:['cav-ec-11','cav-ec-12','cav-ec-13','cav-ec-14','cav-ec-15','cav-ec-16','cav-ec-17','cav-ec-18','cav-ec-19','cav-ec-20']},
+  ecOura:{t:'E-commerce',m:['oura-ec-1','v:oura-1','oura-ec-2','oura-ec-3','v:oura-2','oura-ec-4','oura-ec-5']}
 };
-const SPLIT=['caballos','ruta','rodeo'];
+const SPLIT=['caballos','dia','ruta','rodeo'];
 const SPLIT_IMG={};           // el resto usa sus dos primeras fotos
-const COLS=['ecArmesto','ecCavalier','ecOura'];
-const SOCIAL=[['v:xtrem-1','Xtrem',.5625],['v:public-3','Public',.543],['v:brujitas-1','Las Brujitas',.5625],['v:xtrem-2','Xtrem',.5625],['v:public-4','Public',.574],['v:brujitas-2','Las Brujitas',.5625],['v:xtrem-3','Xtrem',.5625]];
+const COLS=['ecOtono','ecCavalier','ecOura'];
+const SOCIAL=[['v:xtrem-1',.5625],['v:public-3',.543],['v:brujitas-1',.5625],['v:xtrem-2',.5625],['v:public-4',.574],['v:brujitas-2',.5625],['v:xtrem-3',.5625]];
 /* Logos: con archivo usa [archivo, alto en px]; sin archivo muestra el nombre. */
-const LOGOS=[['Armesto','logo-armesto.png',50],['Cavalier','logo-cavalier.png',84],['Oura','logo-oura.svg',44],['Xtrem','logo-xtrem.png',92],['Public','logo-public.png',92],['Las Brujitas','logo-brujitas.png',72],['Sasha Gats','logo-sasha.png',52]];
+const LOGOS=[['Armesto','logo-armesto.png',50],['Cavalier','logo-cavalier.png',84],['Oura','logo-oura.svg',44],['Xtrem','logo-xtrem.png',92],['Public','logo-public.png',92],['Las Brujitas','logo-brujitas.png',72],['Sasha Gats','logo-sasha.png',52],['Carmela Achaval','logo-carmela.png',26]];
 
 /* ───────── armado ───────── */
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
@@ -316,12 +305,11 @@ const media=(k,alt,eager)=>k.startsWith('v:')
   :`<img src="img/${k}.webp" alt="${alt}" ${eager?'':'loading="lazy"'} decoding="async">`;
 
 const two=id=>SPLIT_IMG[id]||G[id].m.slice(0,2);
-for(const [i,cl] of ['l','r'].entries()) $('.half.'+cl).innerHTML=SPLIT.map(id=>`<div>${media(two(id)[i],`${G[id].t} campaign, ${G[id].c}`)}</div>`).join('');
-$('.tag').innerHTML=SPLIT.map(id=>`<button data-g="${id}"><b>${G[id].c}</b><span class="big">${G[id].t}</span><u>See the campaign</u></button>`).join('');
-$('#split').insertAdjacentHTML('beforeend',SPLIT.flatMap(id=>two(id).slice(0,1).map((m,i)=>`<button class="mcard" data-g="${id}">${media(m,`${G[id].t} campaign, ${G[id].c}`)}${i?'':`<span><b>${G[id].c}</b><span class="big" style="position:static;padding:0;display:block">${G[id].t}</span><u>See the campaign</u></span>`}</button>`)).join(''));
-$('#names').innerHTML=COLS.map(id=>`<button data-g="${id}"><span class="big">${G[id].t}</span><u>See all</u></button>`).join('');
-$('#wall').innerHTML=COLS.map(id=>`<div><button class="mh" data-g="${id}"><span class="big">${G[id].t}</span><u>See all</u></button><div class="col">${G[id].m.slice(0,6).map((m,i)=>`<button data-g="${id}" data-i="${i}" aria-label="Open the ${G[id].t} selection, piece ${i+1}">${media(m,`${G[id].t} e-commerce`)}</button>`).join('')}</div></div>`).join('');
-$('#rail').innerHTML=SOCIAL.map(([m,c,r])=>`<figure><div class="m" style="--r:${r}">${media(m,`Social content for ${c}`)}${m.startsWith('v:')?'<button class="snd" aria-pressed="false">Sound on</button>':''}</div><figcaption>${c}</figcaption></figure>`).join('');
+for(const [i,cl] of ['l','r'].entries()) $('.half.'+cl).innerHTML=SPLIT.map(id=>`<div>${media(two(id)[i],`${G[id].t} campaign`)}</div>`).join('');
+$('.tag').innerHTML=SPLIT.map(id=>`<button data-g="${id}"><span class="big">${G[id].t}</span><u>See the campaign</u></button>`).join('');
+$('#split').insertAdjacentHTML('beforeend',SPLIT.flatMap(id=>two(id).slice(0,1).map((m,i)=>`<button class="mcard" data-g="${id}">${media(m,`${G[id].t} campaign`)}${i?'':`<span><span class="big" style="position:static;padding:0;display:block">${G[id].t}</span><u>See the campaign</u></span>`}</button>`)).join(''));
+$('#wall').innerHTML=COLS.map((id,k)=>`<div><div class="col">${G[id].m.slice(0,6).map((m,i)=>`<button data-g="${id}" data-i="${i}" aria-label="Open gallery ${k+1}, piece ${i+1}">${media(m,`E-commerce, piece ${i+1}`)}</button>`).join('')}</div></div>`).join('');
+$('#rail').innerHTML=SOCIAL.map(([m,r],i)=>`<figure><div class="m" style="--r:${r}">${media(m,`Social content ${i+1}`)}${m.startsWith('v:')?'<button class="snd" aria-pressed="false">Sound on</button>':''}</div></figure>`).join('');
 const li=LOGOS.map(([n,f,h])=>`<li>${f?`<img src="img/${f}" alt="${n}" style="--h:${h}px">`:`<span>${n}</span>`}</li>`).join('');
 $('#belt').innerHTML=`<ul>${li}</ul><ul aria-hidden="true">${li}</ul>`.repeat(2).replace(/<\/ul><ul>/,'</ul><ul aria-hidden="true">');
 
@@ -342,8 +330,8 @@ $('#prev').onclick=()=>step($('#rail'),-1);$('#next').onclick=()=>step($('#rail'
 /* galería */
 const dlg=$('#dlg'),shots=$('#shots');
 document.addEventListener('click',e=>{const b=e.target.closest('[data-g]');if(!b)return;const g=G[b.dataset.g];
-  $('#gt').textContent=g.t;$('#gp').textContent=g.c;
-  shots.innerHTML=g.m.map((m,i)=>media(m,`${g.t}, ${g.c}, piece ${i+1}`)).join('');
+  $('#gt').textContent=g.t;
+  shots.innerHTML=g.m.map((m,i)=>media(m,`${g.t}, piece ${i+1}`)).join('');
   shots.querySelectorAll('video').forEach(v=>{v.controls=true;watch(v)});
   document.documentElement.style.overflow='hidden';dlg.showModal();shots.scrollLeft=0;shots.focus({preventScroll:true});
   const t=shots.children[+b.dataset.i||0],im=[...shots.querySelectorAll('img')];im.forEach(x=>x.loading='eager');
@@ -353,11 +341,10 @@ $('#close').onclick=()=>dlg.close();
 $$('.nx').forEach(b=>b.onclick=()=>step(shots,+b.dataset.d));
 for(const el of [shots,$('#rail')])el.addEventListener('keydown',e=>{const d={ArrowRight:1,ArrowLeft:-1}[e.key];if(d&&e.target===el){e.preventDefault();step(el,d)}});
 
-/* menú del celular y mail */
+/* menú del celular */
 const nav=$('#nav'),mb=$('#menu'),tog=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'};
 mb.onclick=()=>tog(!nav.classList.contains('open'));$('#links').onclick=()=>tog(false);
 addEventListener('keydown',e=>e.key==='Escape'&&tog(false));
-$('#copy').onclick=async e=>{try{await navigator.clipboard.writeText('felipe@alumiastudio.net');e.target.textContent='Copied'}catch{e.target.textContent='Select it and copy'}setTimeout(()=>e.target.textContent='Copy email',2000)};
 
 /* ───────── movimiento ───────── */
 const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),ease=x=>x<.5?4*x*x*x:1-(-2*x+2)**3/2,mix=(a,b,t)=>a+(b-a)*t;
